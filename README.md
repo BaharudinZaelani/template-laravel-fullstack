@@ -1,5 +1,3 @@
-## Laravel 12
-
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -10,7 +8,18 @@
 </p>
 
 ## Folder Tree
+
 ```
+└── 📁app
+    └── 📁Http
+        └── 📁Controllers
+            ├── Controller.php
+            ├── HomeController.php
+    └── 📁Models
+        ├── User.php
+    └── 📁Providers
+        └── AppServiceProvider.php
+
 └── 📁resources
     └── 📁css
         ├── app.css
@@ -27,3 +36,9 @@
         └── 📁templates
             └── app.blade.php
 ```
+
+## Tech Stack
+
+- Vite
+- Laravel 12
+- TailwindCSS
